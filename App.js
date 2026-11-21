@@ -225,9 +225,11 @@ export default function App() {
             <button className="flashcard" onClick={() => setRevealed(!revealed)} aria-expanded={revealed}>
               <span className="eyebrow">{card.kind}</span>
               <strong className={card.kind === 'Cấu trúc' ? 'grammar' : ''}>{card.front}</strong>
-              {revealed ? <span className="answer">{card.pinyin && <span className="pinyin">{card.pinyin}</span>}
-                {card.example && <span lang="zh-Hans">{card.example}</span>}<span>{card.back}</span></span>
-                : <span className="quiet">Chạm để lật thẻ</span>}
+              {revealed ? <span className="answer">
+                {card.example && <span lang="zh-Hans">{card.example}</span>}
+                <span className="pinyin" lang="zh-Latn-pinyin">{card.pinyin}</span>
+                <span>{card.back}</span>
+              </span> : <span className="quiet">Lật thẻ để xem pinyin và nghĩa</span>}
             </button>
             <div className="actions review">
               {revealed ? ['Quên', 'Khó', 'Nhớ'].map(rating => <button key={rating}
