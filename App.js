@@ -72,6 +72,31 @@ function Writer({ character }) {
   </div>;
 }
 
+function Pronunciation({ cardId }) {
+  const player = useRef(null);
+  const [hasError, setHasError] = useState(false);
+
+  useEffect(() => {
+    const audio = player.current;
+    return () => audio.pause();
+  }, []);
+
+  function play() {
+    const audio = player.current;
+    setHasError(false);
+    if (audio.currentTime > 0) audio.currentTime = 0;
+    audio.play().catch(error => {
+      if (error.name !== 'AbortError' && player.current === audio) setHasError(true);
+    });
+  }
+
+  return <div className="pronunciation">
+    <audio ref={player} preload="none" src={'/audio/' + cardId + '.mp3'} />
+    <button type="button" onClick={play}>Nghe phát âm</button>
+    {hasError && <span className="quiet" role="status">Chưa phát được âm thanh. Hãy thử lại.</span>}
+  </div>;
+}
+
 function SourceReader({ lesson }) {
   const last = lessons.find(item => item.number === lesson.number + 1)?.page ?? 233;
   const [page, setPage] = useState(lesson.page);
@@ -232,6 +257,7 @@ export default function App() {
               </span> : <span className="quiet">Lật thẻ để xem pinyin và nghĩa</span>}
             </button>
             <div className="actions review">
+              <Pronunciation key={card.id} cardId={card.id} />
               {revealed ? ['Quên', 'Khó', 'Nhớ'].map(rating => <button key={rating}
                 className={rating === 'Nhớ' ? 'primary' : ''} onClick={() => grade(rating)}>{rating}</button>) :
                 <button className="primary" onClick={() => setRevealed(true)}>Lật thẻ</button>}

@@ -50,6 +50,8 @@ h2{font-size:1.18rem;margin:0 0 .65rem;color:var(--ink)}
 .primary{color:white;background:#205540;border-color:#205540;font-weight:680}
 .primary:hover{color:white;background:#194533}
 .review{justify-content:flex-end;margin-top:.8rem}
+.pronunciation{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin-right:auto}
+.pronunciation button{min-height:44px;color:var(--ink);font-weight:650}
 .empty{text-align:center;padding:1.75rem .5rem;color:var(--ink)}
 .writer-panel{text-align:center;margin-top:1.1rem}.centered{justify-content:center}
 .writing-grid{width:222px;height:222px;margin:auto;border:1px solid #bdd0bf;background:linear-gradient(90deg,transparent 49.7%,#c4d3c5 50%,transparent 50.3%),linear-gradient(transparent 49.7%,#c4d3c5 50%,transparent 50.3%),#f6f9f4;touch-action:none}
