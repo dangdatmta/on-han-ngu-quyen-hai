@@ -1,0 +1,6 @@
+{
+  "expo": {
+    "name": "Ôn Hán ngữ", "slug": "on-han-ngu",
+    "platforms": ["web"], "web": {"bundler": "metro", "output": "single"}
+  }
+}

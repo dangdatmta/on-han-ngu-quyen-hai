@@ -1,0 +1,39 @@
+大夫：
+ddifu：
+喝什么了？
+He shenme le？
+病人：
+bingren：
+喝了一瓶啤酒。
+He le yi ping piru.
+大夫：
+ddifu：
+发烧吗？
+Fa shao ma？
+病人：不发烧。
+bingren：
+Bu fa shao.
+大夫：
+ddifu：
+你先去化验一下 大便，然后我再给你
+Ni xian qu huayan yixid dabianranhou wo zai gei ni
+检查检查。
+jiancha jidnchd.
+病人：好吧。
+bingren: Hao ba.
+（化验以后）
+大夫：
+ddifu：
+化验 结果 出来了吗？
+Huayan jieguo chulai le ma？
+病人：出来了。
+bingren: Chulai
+e.
+（大夫看化验结果）
+病人：大夫，我是不是得了 肠炎？
+bingren：
+Daifu, wo shi bu shi de le changyan？
+大夫：我看了化验 结果。不是肠炎，只是
+ddifu：
+Wo kan le huayan jieguo. Bu shi changyan, zhi shi
+•161•

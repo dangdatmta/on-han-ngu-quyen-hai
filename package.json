@@ -1,0 +1,16 @@
+{
+  "name": "on-han-ngu",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": { "web": "expo start --web", "build": "expo export --platform web && node scripts/pwa.mjs" },
+  "dependencies": {
+    "expo": "^56.0.0",
+    "hanzi-writer": "^3.7.3",
+    "hanzi-writer-data": "^2.0.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-native-web": "^0.21.0",
+    "react-native": "0.85.3"
+  }
+}
