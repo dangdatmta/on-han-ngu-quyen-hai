@@ -161,7 +161,7 @@ export default function App() {
     setIndex(index + 1);
   }
 
-  return <View style={{ minHeight: '100vh' }}>
+  return <View style={{ width: '100%', minWidth: 0, minHeight: '100vh' }}>
     <div className="shell">
       <aside className="sidebar" aria-label="Lộ trình">
         <div className="brand"><span className="seal" aria-hidden="true">汉</span><div><strong>Ôn Hán ngữ</strong><small>Giáo trình · Quyển 2</small></div></div>
