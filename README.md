@@ -7,7 +7,13 @@ npm ci
 npm run web
 ```
 
-Chạy `npm run build` để tạo bản tĩnh trong `dist`. Khi mở qua một địa chỉ HTTPS riêng tư bằng Safari trên iPhone, chọn **Chia sẻ → Thêm vào màn hình chính** và bật **Mở dưới dạng ứng dụng web**.
+Chạy `npm run build` để tạo bản tĩnh trong `dist`.
+
+## Triển khai Vercel
+
+Import repo hoặc fork vào Vercel và dùng thư mục gốc của repo làm **Root Directory**. Tệp `vercel.json` cấu hình lệnh build `npm run build` và thư mục xuất bản `dist`.
+
+Khi mở bằng Safari trên iPhone, chọn **Chia sẻ → Thêm vào màn hình chính** và bật **Mở dưới dạng ứng dụng web**.
 
 ## Phạm vi
 
